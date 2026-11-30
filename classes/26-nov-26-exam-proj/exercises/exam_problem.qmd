@@ -27,9 +27,9 @@ Verification code can go in the appendix, but main conclusions should be written
 
 ## 3. Parameter estimation
 Blood perfusion rate can vary considerably, depending on the level of physical exertion and the outdoor temperature.
-The measurements in the file [`skin_temp.csv`](https://github.com/AU-BCE-EE/course-modelling-2026/blob/main/classes/27-nov-30-exam-proj/exercises/skin_temp.csv) can be used to determine a best-fit value through parameter estimation.
+The measurements in the file [`skin_temp.csv`](https://github.com/AU-BCE-EE/course-modelling-2026/blob/main/classes/26-nov-26-exam-proj/exercises/skin_temp.csv) can be used to determine a best-fit value through parameter estimation.
 The data are for the surface temperature of skin on a subject's cheek measured after 1 hour at room temperature and 1 hour at a much cooler temperature.
-Air temperature for the experiment is given in the file [`air_temp.csv`](https://github.com/AU-BCE-EE/course-modelling-2026/blob/main/classes/27-nov-30-exam-proj/exercises/air_temp.csv).
+Air temperature for the experiment is given in the file [`air_temp.csv`](https://github.com/AU-BCE-EE/course-modelling-2026/blob/main/classes/26-nov-26-exam-proj/exercises/air_temp.csv).
 Use the data to estimate the perfusion rate for your model. 
 See section 5 below for values you can use for other important parameters.
 
