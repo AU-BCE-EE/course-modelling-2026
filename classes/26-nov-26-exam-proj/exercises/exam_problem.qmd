@@ -50,7 +50,7 @@ You should assume the following for parameter estimation and reference condition
 * Surface heat transfer convection coefficient (indoors): 9 $\WpmspK$
 * Skin and tissue thermal conductivity: 0.3 $\WpmpK$
 * Density: 1000 $\kgpmc$
-* Specific heat capacity: 3600 $\Jpkg$
+* Specific heat capacity: 3600 $\JpkgpK$
 
 ## 6. Report
 ### Structure
