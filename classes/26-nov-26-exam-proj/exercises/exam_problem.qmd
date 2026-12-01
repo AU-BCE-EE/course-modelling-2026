@@ -23,8 +23,8 @@ That information should be present in docstrings and single line comments.
 You can find examples of this throughout the book, an explanation in [Chapter3](https://au-bce-ee.github.io/modeling-py-book/03_solving.html), and an example you could download in the [parameter estimation solution](https://github.com/AU-BCE-EE/course-modelling-2026/blob/main/classes/21-01-nov-par-est/script-solution).
 
 ## 2. Verification 
-Implement checks to ensure that your heat balance adds up and that no energy is unaccounted for. 
-Use other verification test to ensure that you model responds correctly to input parameters. 
+Implement checks to ensure that your heat balance adds up and that no energy is unaccounted for (optional but recommended). 
+Use other verification tests to ensure that you model responds correctly to input parameters. 
 Verification code can go in the appendix, but main conclusions should be written in the report.   
 
 ## 3. Parameter estimation
