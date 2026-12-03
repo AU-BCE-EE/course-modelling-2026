@@ -1,0 +1,9 @@
+# Mini-project 2 solution
+
+This solution consists of the following files, all of which can be downloaded from <https://github.com/AU-BCE-EE/course-modelling-2026/tree/main/classes/23-16-nov-mini-proj2/solutions>:
+
+* `O2dc_mods.py`: Model module with two versions of the model, the main part of the solution
+* `application.py`: A script that applies the model, producing plots in the `plots` directory
+* `demo.py`: A script that demonstrates the model and produces some additional plots
+
+The remaining files are from last year's version of the assignment and do not include the interphase mass transfer coefficient component.
