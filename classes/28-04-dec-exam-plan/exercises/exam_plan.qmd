@@ -9,7 +9,7 @@
 |Omer Bajrovic|4|19-Jan|10:40|11:05|
 |Laura Løkke Petersen|4|19-Jan|11:05|11:30|
 |David Nielsen|3|19-Jan|11:30|11:55|
-|BREAK|BREAK|BREAK|11:55|12:55|
+|BREAK||19-Jan|11:55|12:55|
 |Lasse Kjærager|3|19-Jan|12:55|13:20|
 |Thomas Hansen|3|19-Jan|13:20|13:45|
 |Frederik Vindt Jørgensen|5|19-Jan|13:45|14:10|
@@ -18,3 +18,16 @@
 |Alfred Berg|8|19-Jan|15:00|15:25|
 |Markus Ferrarese|8|19-Jan|15:25|15:50|
 |Villads Skyberg|8|19-Jan|15:50|16:15|
+|Celina Lind Thorsted|1|20-Jan|9:00|9:25|
+|Julie Holck Holm Hansen|1|20-Jan|9:25|9:50|
+|Mia Tribler Pedersen|1|20-Jan|9:50|10:15|
+|Victoria Thornvig Vingtoft Mikkelsen|1|20-Jan|10:15|10:40|
+|Emma Harboe Nielsen|2|20-Jan|10:40|11:05|
+|Mai Berg Sørensen|2|20-Jan|11:05|11:30|
+|Bella Kristine Juul|2|20-Jan|11:30|11:55|
+|BREAK||20-Jan|11:55|12:55|
+|Julie Ida Fredsted|2|20-Jan|12:55|13:20|
+|Laura Byskov Aggerholm|6|20-Jan|13:20|13:45|
+|Thorbjørn Claudi Westh|6|20-Jan|13:45|14:10|
+|Marcus Maigaard Rasmussen|6|20-Jan|14:10|14:35|
+|Astrid Risbøl Hansen|6|20-Jan|14:35|15:00|
